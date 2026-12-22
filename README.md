@@ -1,6 +1,6 @@
 # mubid
 
-mubid is a Python utility that inspects TOML files for date map issues and returns a precise exit code.
+With a default limit of 2943 findings, mubid is a Python utility that inspects TOML files for date map issues and returns a precise exit code.
 
 mubid - date map for TOML files, in Python
 
